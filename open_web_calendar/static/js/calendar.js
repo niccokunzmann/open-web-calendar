@@ -13,6 +13,36 @@ function parseDate(yyyy_mm_dd) {
     return new Date(parseInt(numbers[1]), parseInt(numbers[2]) - 1, parseInt(numbers[3]))
 }
 
+function configureSchedulerClock(timeZone) {
+    if (!timeZone || timeZone === getTimezone()) {
+        return;
+    }
+    let formatter;
+    try {
+        formatter = new Intl.DateTimeFormat("en-US", {
+            timeZone, hourCycle: "h23",
+            year: "numeric", month: "numeric", day: "numeric",
+            hour: "numeric", minute: "numeric", second: "numeric"
+        });
+    } catch (error) {
+        // A time zone unknown to this browser should not prevent loading the calendar.
+        if (error instanceof RangeError) return;
+        throw error;
+    }
+    // DHTMLX reads local Date fields on each marker refresh. Keep the clock
+    // live and use the same wall time as the events in the selected zone.
+    Object.defineProperty(scheduler.config, "now_date", {
+        configurable: true,
+        get() {
+            const parts = {};
+            for (const {type, value} of formatter.formatToParts()) {
+                parts[type] = value;
+            }
+            return new Date(parts.year, parts.month - 1, parts.day, parts.hour, parts.minute, parts.second);
+        }
+    });
+}
+
 function escapeHtml(unsafe) {
     // from https://stackoverflow.com/a/6234804
     return unsafe
@@ -409,6 +439,7 @@ function loadCalendar() {
      * see https://docs.dhtmlx.com/scheduler/limits.html
      */
     scheduler.config.mark_now = true;
+    configureSchedulerClock(specification.timezone);
     // set the start of the week. See https://docs.dhtmlx.com/scheduler/api__scheduler_start_on_monday_config.html
     scheduler.config.start_on_monday = specification["start_of_week"] != "su";
     let hour_division = parseInt(specification["hour_division"]);
@@ -424,7 +455,7 @@ function loadCalendar() {
     }
     scheduler.config.first_hour = parseInt(specification["starting_hour"]);
     scheduler.config.last_hour = parseInt(specification["ending_hour"]);
-    const date = specification["date"] ? parseDate(specification["date"]) : new Date();
+    const date = specification["date"] ? parseDate(specification["date"]) : scheduler.config.now_date;
     scheduler.init('scheduler_here', date, specification["tab"]);
 
     // see https://docs.dhtmlx.com/scheduler/custom_events_content.html
