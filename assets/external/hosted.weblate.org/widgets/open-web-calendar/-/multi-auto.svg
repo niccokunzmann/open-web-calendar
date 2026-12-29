@@ -42,11 +42,11 @@
    style="font-style:normal;font-weight:normal;font-size:11px;font-family:'Source Sans 3',sans-serif;fill:#808080"
    x="360"
    y="35"
-   id="percent35">23%</text>
+   id="percent35">24%</text>
 <rect
    style="fill:#cc3d20;fill-opacity:1;stroke:none"
    id="rect35"
-   width="35"
+   width="36"
    height="6"
    x="200"
    rx="2"
@@ -203,11 +203,11 @@
    style="font-style:normal;font-weight:normal;font-size:11px;font-family:'Source Sans 3',sans-serif;fill:#808080"
    x="360"
    y="140"
-   id="percent140">100%</text>
+   id="percent140">99%</text>
 <rect
    style="fill:#158068;fill-opacity:1;stroke:none"
    id="rect140"
-   width="150"
+   width="149"
    height="6"
    x="200"
    rx="2"
@@ -410,11 +410,11 @@
    style="font-style:normal;font-weight:normal;font-size:11px;font-family:'Source Sans 3',sans-serif;fill:#808080"
    x="360"
    y="275"
-   id="percent275">52%</text>
+   id="percent275">48%</text>
 <rect
-   style="fill:#1565c0;fill-opacity:1;stroke:none"
+   style="fill:#cc3d20;fill-opacity:1;stroke:none"
    id="rect275"
-   width="78"
+   width="72"
    height="6"
    x="200"
    rx="2"
@@ -456,11 +456,11 @@
    style="font-style:normal;font-weight:normal;font-size:11px;font-family:'Source Sans 3',sans-serif;fill:#808080"
    x="360"
    y="305"
-   id="percent305">40%</text>
+   id="percent305">38%</text>
 <rect
    style="fill:#cc3d20;fill-opacity:1;stroke:none"
    id="rect305"
-   width="60"
+   width="57"
    height="6"
    x="200"
    rx="2"
@@ -502,11 +502,11 @@
    style="font-style:normal;font-weight:normal;font-size:11px;font-family:'Source Sans 3',sans-serif;fill:#808080"
    x="360"
    y="335"
-   id="percent335">24%</text>
+   id="percent335">23%</text>
 <rect
    style="fill:#cc3d20;fill-opacity:1;stroke:none"
    id="rect335"
-   width="36"
+   width="34"
    height="6"
    x="200"
    rx="2"
@@ -525,11 +525,11 @@
    style="font-style:normal;font-weight:normal;font-size:11px;font-family:'Source Sans 3',sans-serif;fill:#808080"
    x="360"
    y="350"
-   id="percent350">56%</text>
+   id="percent350">52%</text>
 <rect
    style="fill:#1565c0;fill-opacity:1;stroke:none"
    id="rect350"
-   width="84"
+   width="78"
    height="6"
    x="200"
    rx="2"
@@ -548,11 +548,11 @@
    style="font-style:normal;font-weight:normal;font-size:11px;font-family:'Source Sans 3',sans-serif;fill:#808080"
    x="360"
    y="365"
-   id="percent365">6%</text>
+   id="percent365">5%</text>
 <rect
    style="fill:#cc3d20;fill-opacity:1;stroke:none"
    id="rect365"
-   width="9"
+   width="8"
    height="6"
    x="200"
    rx="2"
@@ -571,11 +571,11 @@
    style="font-style:normal;font-weight:normal;font-size:11px;font-family:'Source Sans 3',sans-serif;fill:#808080"
    x="360"
    y="380"
-   id="percent380">31%</text>
+   id="percent380">29%</text>
 <rect
    style="fill:#cc3d20;fill-opacity:1;stroke:none"
    id="rect380"
-   width="47"
+   width="44"
    height="6"
    x="200"
    rx="2"
@@ -663,11 +663,11 @@
    style="font-style:normal;font-weight:normal;font-size:11px;font-family:'Source Sans 3',sans-serif;fill:#808080"
    x="360"
    y="440"
-   id="percent440">62%</text>
+   id="percent440">63%</text>
 <rect
    style="fill:#1565c0;fill-opacity:1;stroke:none"
    id="rect440"
-   width="93"
+   width="94"
    height="6"
    x="200"
    rx="2"
@@ -801,11 +801,11 @@
    style="font-style:normal;font-weight:normal;font-size:11px;font-family:'Source Sans 3',sans-serif;fill:#808080"
    x="360"
    y="530"
-   id="percent530">32%</text>
+   id="percent530">30%</text>
 <rect
    style="fill:#cc3d20;fill-opacity:1;stroke:none"
    id="rect530"
-   width="49"
+   width="46"
    height="6"
    x="200"
    rx="2"
